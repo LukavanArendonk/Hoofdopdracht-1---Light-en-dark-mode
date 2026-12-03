@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+    margin: 0;
+    min-height: 100vh;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+#emoji {
+    font-size: 5rem;
+    margin: 20px 0 40px;
+}
+
+button {
+    font-size: 1rem;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.light {
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+.light button {
+    background-color: white;
+    color: #222;
+    border: 2px solid #222;
+}
+
+.dark {
+    background-color: #1e1e2f;
+    color: white;
+}
+
+.dark button {
+    background-color: #3a3a55;
+    color: white;
+    border: 2px solid white;
+}
